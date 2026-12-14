@@ -23,3 +23,6 @@ localhost
 .lloc2.test
 .bbc.co.uk
 .coollabs.io
+.primerlloc.test
+.segonlloc.test
+.tercerlloc.test

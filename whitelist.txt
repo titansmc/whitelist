@@ -26,3 +26,6 @@ localhost
 .primerlloc.test
 .segonlloc.test
 .tercerlloc.test
+.lloc1.test
+.lloc2.test
+.lloc.test

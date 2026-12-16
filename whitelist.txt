@@ -19,8 +19,6 @@ developer.mozilla.org
 .pabpereza.dev
 .hcaptcha.com
 localhost
-.lloc1.test
-.lloc2.test
 .bbc.co.uk
 .coollabs.io
 .primerlloc.test
@@ -29,3 +27,8 @@ localhost
 .lloc1.test
 .lloc2.test
 .lloc.test
+.nginx.org
+.logs.test
+.estatic.test
+.segur.test
+.apache.org
